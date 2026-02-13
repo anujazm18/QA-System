@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+conda-env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PyTorch and ML
+*.pth
+*.pt
+checkpoint*/
+runs/
+weights/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data
+data/
+*.csv
+*.json
+!sample_data.json
+!config_example.json
+
+# Outputs
+outputs/
+qa_outputs/
+qa_model_outputs/
+plots/
+logs/
+*.log
+
+# API
+*.db
+*.sqlite
+instance/
+
+# System
+.env
+.env.local
+*.bak
+*.tmp
+
+# Project specific
+train_results/
+eval_results/
+checkpoints/
+predictions/
+references/
